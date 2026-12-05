@@ -1,0 +1,12 @@
+Learn and think
+
+Cramming facts before thinking wastes effort. Thinking with
+nothing in memory also leaves you guessing.
+
+* Memorizing first. Facts vanish when you never ask why
+  they work or test where they break.
+* Thinking without facts. You invent confident answers on
+  top of false assumptions.
+
+Wrestle with the problem first. You will see what matters,
+and sleep will lock those parts into memory.

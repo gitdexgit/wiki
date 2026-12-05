@@ -1,0 +1,11 @@
+# Tint display with stock xrandr
+
+# List active outputs
+xrandr --query | awk '/ connected/{print $1}'
+
+# --gamma shifts RGB midtones, --brightness dims pure white
+xrandr --output HDMI-1 --gamma 1:0.7:0.4 --brightness 0.8
+xrandr --output HDMI-1 --gamma 1:1:1 --brightness 1
+
+# Set mode directly, --auto can pick the wrong size
+xrandr --output HDMI-1 --mode 1920x1080

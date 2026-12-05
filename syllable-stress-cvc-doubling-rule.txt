@@ -1,0 +1,26 @@
+RULE: Double CVC endings only on stressed final beats.
+
+1. A syllable is one word beat built on a vowel sound.
+   Have the class put a hand under their chin and say
+   the word, since each drop is one beat, like cat at
+   1, water at 2, and banana at 3. Count vowel sounds,
+   not letters, so make is 1 beat with a silent e.
+
+2. One syllable CVC words always double the end letter.
+   A single beat word always carries stress, so sit
+   becomes sitting and run becomes running. Do not
+   double words ending in w, x, or y like playing, or
+   words with two vowels before the end like eating.
+
+3. Two syllable words double only on final stress.
+   Say the word out loud and double the last consonant
+   only if the second beat hits harder, like begin to
+   beginning. Plain verbs like listen and open stress
+   the first beat, so they stay listening and opening.
+
+4. Three syllable words use the same final stress rule.
+   Most long verbs stress beat one or two, so remember
+   becomes remembering and develop becomes developing.
+   Only verbs that stress the very last beat double,
+   like overlap to overlapping or resubmit to
+   resubmitting.

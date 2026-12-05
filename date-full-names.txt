@@ -1,0 +1,11 @@
+# Print full weekday, full month, and zero-padded day.
+# %A prints full weekday name, %B full month, %d day 01-31.
+date +"%A %B %d"
+
+# Print full weekday, day number, then full month name.
+# Quotes keep spaces inside one format string for date.
+date +"%A %d %B"
+
+# Print full month name with a trailing space.
+# %B expands to the locale full month name like December.
+date +"%B "

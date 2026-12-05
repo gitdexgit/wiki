@@ -1,0 +1,13 @@
+Cost of mistakes
+
+The size of the downside matters more than the odds of winning.
+A 1% chance of losing $10 is harmless. A 1% chance of losing
+your business can wipe you out.
+
+* Low cost of failure. Move fast and fix bugs later.
+  Reversible choices reward speed.
+* High cost of failure. Slow down and check the work line
+  by line. Irreversible choices punish shortcuts.
+
+Never treat a cheap test like a rocket launch, and never
+treat a fatal risk like a cheap test.

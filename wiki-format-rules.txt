@@ -1,0 +1,25 @@
+RULE: Plain ASCII only. Write runbooks for stock tools.
+
+1. Split notes into fixes and rules.
+   Fixes use # comments plus exact stock commands. Ideas
+   and rules use the layout of this file.
+
+2. Explain why flags work in every fix note.
+   Never write bare commands. State what the flags or
+   numbers do so muscle memory holds offline.
+
+3. Keep text under 65 chars and commands on one line.
+   Phone screens and less need narrow lines. Single-line
+   commands let grep return the full fix in one hit.
+
+4. Ban AI formatting and custom script habits.
+   Never write **bold**, ### headers, em dashes, or
+   Summary blocks. Assume stock bash, vi, and no aliases.
+
+5. Use numbered points, never bullet essays.
+   Start each point with a short claim, then add one
+   concrete sentence. Stop at 4 points for normal notes.
+
+6. Name files in lowercase kebab-case ending in .txt.
+   Use 2 to 3 concrete words for fixes, like
+   xrandr-orange-light.txt. Use 4 to 7 words for ideas.
