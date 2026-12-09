@@ -1,0 +1,14 @@
+RULE: Check what happens right after you get the output.
+
+1. Ask "I get X, and then what?" before acting.
+   A fast win is a bad trade if the side effect
+   causes a worse problem on the next step.
+
+2. Skip gains whose later cost outweighs the win.
+   Take the shortcut when the aftermath leaves you
+   with little or no new mess to clean up.
+
+Example: diving a League tower for a 300 gold kill.
+    1. You burn flash and ult to grab the kill.
+    2. Right after, their jungler takes Dragon uncontested.
+    3. Skip the 300 gold when the next step costs Dragon.

@@ -1,12 +1,13 @@
-Learn and think
+RULE: Wrestle with a problem before memorizing answers.
 
-Cramming facts before thinking wastes effort. Thinking with
-nothing in memory also leaves you guessing.
+1. Memorizing first wastes effort.
+   Facts vanish quickly when you never ask why they
+   work or test where they break.
 
-* Memorizing first. Facts vanish when you never ask why
-  they work or test where they break.
-* Thinking without facts. You invent confident answers on
-  top of false assumptions.
+2. Thinking with zero facts breeds confident guesses.
+   Pure guessing invents clean stories on top of
+   wrong assumptions.
 
-Wrestle with the problem first. You will see what matters,
-and sleep will lock those parts into memory.
+3. Struggle first, then let sleep lock it in.
+   Work the problem until you see the gaps, then sleep
+   so your brain keeps what mattered.

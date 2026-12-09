@@ -1,0 +1,13 @@
+RULE: Learn C and security together by breaking small code.
+
+1. Study C99 slowly with paper notes.
+   Read K. N. King and write small test programs
+   without rushing through chapters.
+
+2. Trigger classic bugs on purpose in your own code.
+   Start with scanf %s buffer overflows to watch how
+   bugs happen in real memory.
+
+3. Compare warnings against hardened compiler builds.
+   Compile with -Wall -Wextra first, then test flags
+   to see what slips past checks.

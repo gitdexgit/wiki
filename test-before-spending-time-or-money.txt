@@ -1,0 +1,15 @@
+RULE: Test things before spending time or money.
+
+1. Strip the pitch down to bare facts.
+   Drop analogies and check how it works on its own.
+
+2. Picture how this fails before you start.
+   List the obvious ways it wastes time or adds work.
+
+3. Hunt for proof that it does not work.
+   Look for where it failed before trusting praise.
+
+Example: buying a cheap car that looks clean.
+1. Shiny paint cannot make a bad engine run.
+2. It breaks down fast and costs double in repairs.
+3. Ask a mechanic what breaks first on that model.

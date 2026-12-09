@@ -1,0 +1,13 @@
+RULE: Keep local notes small and skip general internet trivia.
+
+1. Save fixes tied to your own setup or habits.
+   Keep commands, config values, and conventions that
+   search engines cannot know about your machines.
+
+2. Save repeated lookups and painful fixes.
+   Write a note when finding an exact flag or answer
+   took long enough that you refuse to dig twice.
+
+3. Leave general facts to docs, search, or bookmarks.
+   Do not copy tutorials or random links into wiki
+   when a browser bookmark or man page works.

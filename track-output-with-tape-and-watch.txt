@@ -1,0 +1,18 @@
+RULE: Track output instead of time or tool syntax.
+
+1. Tape one active slip to your screen bezel.
+   You cannot pkill tape, so keep one task taped,
+   at most one on the desk, and pocket it with a
+   blank card when you leave.
+
+2. Put spare ideas on the wall if worth standing up.
+   Having to stand up kills fake tasks, mark needs
+   with a star, and log work in ~/todo.txt and git.
+
+3. Trash unfinished slips at night.
+   Skip rollover and duplicate lists because your
+   brain will bring back anything that mattered.
+
+4. Time 1h blocks on a 12:00 analog watch.
+   Reset the hands to noon with no software, and let
+   water, toilet, and family happen without guilt.

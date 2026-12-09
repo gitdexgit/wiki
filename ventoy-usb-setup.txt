@@ -1,7 +1,8 @@
-# 1. Identify the USB drive letter first, never guess:
+# Check USB device name first; never guess the letter.
 lsblk
 
-# 2. Format and install Ventoy:
+# Format and install Ventoy onto USB drive /dev/sdX.
+# -i installs Ventoy fresh and wipes all data on /dev/sdX.
 sudo ventoy -i /dev/sdX
 
-# 3. Mount the new partition and copy ISO files directly into it.
+# Mount the large Ventoy partition and copy ISO files directly.

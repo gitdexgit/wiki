@@ -1,10 +1,7 @@
-# TTY1 uses display :0. TTY2 must use :1 to avoid crashes.
-
-# Start default desktop on second display:
+# Start a second X desktop on TTY2 using display :1.
+# TTY1 owns :0, so :1 avoids colliding with session zero.
+# -- separates client args on the left from X server args.
 startx -- :1
 
-# Start a specific desktop or app:
-startx COMMAND -- :1
-
-# Example:
+# Launch a specific desktop or app on display :1.
 startx /usr/bin/xfce4-session -- :1

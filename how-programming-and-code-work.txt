@@ -1,0 +1,18 @@
+IDEA: Code is rules a machine runs on input.
+
+1. Programming solves the problem first.
+   Plan the steps, then write them in a computer language.
+
+2. Coding writes rules into a code file.
+   You or AI translate human steps for the machine.
+
+3. Input must follow a strict format.
+   Rules cannot catch everything, so keep input clean.
+
+4. The machine runs code on input for output.
+   It reads clean data, follows rules, and answers.
+
+Example: using a calculator.
+1. Input is 2 + 2, not "add two and two".
+2. The machine runs built-in code on 2 + 2.
+3. Output is 4.

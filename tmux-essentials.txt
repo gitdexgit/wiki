@@ -1,5 +1,6 @@
-# Fix Vim Escape key lag
+# Put these two lines in ~/.tmux.conf for Vim and scrolling.
+# -sg sets server-global escape wait to 10ms so Esc is instant.
 set -sg escape-time 10
 
-# Enable mouse scroll and pane selection
+# -g enables mouse scroll and pane clicks across all sessions.
 set -g mouse on

@@ -1,5 +1,4 @@
-
-Run this command and args on CLI, make sure you have tt installed "https://github.com/lemnos/tt": 
-
+# Run terminal typing test tt with minimal distractions.
+# -blockcursor keeps default cursor, -highlight1 current word.
+# -notheme keeps your terminal colors instead of custom themes.
 tt -blockcursor -highlight1 -notheme
-

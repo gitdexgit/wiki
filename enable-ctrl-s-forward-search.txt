@@ -1,10 +1,13 @@
-GOAL: Enable Ctrl+s forward search after Ctrl+r, or recover when you overshoot.
+RULE: Disable flow control so Ctrl+S searches bash history.
 
-1. Turn off terminal flow control
-   Run stty -ixon on any unknown box so Ctrl+s searches forward instead of freezing output.
+1. Run stty -ixon on any unknown terminal.
+   This stops Ctrl+S from freezing screen output and
+   lets it step forward after Ctrl+R.
 
-2(optional). Save it in shell config
-   In .bashrc add [[ -t 0 ]] && stty -ixon so scp and rsync do not error. In .zshrc use setopt no_flow_control.
+2. Guard stty -ixon behind an interactive check.
+   Put [[ -t 0 ]] && stty -ixon in .bashrc so rsync
+   and scp never choke on non-TTY shells.
 
-3(tip... I don't quit understand this yet). Recover without Ctrl+s
-   Press Ctrl+g to cancel and type two more characters, or press Right to accept the line and step with Ctrl+n or Down.
+3. Recover without Ctrl+S if you overshoot in search.
+   Press Ctrl+G to cancel, or press Right Arrow to
+   accept the line and step with Ctrl+N.

@@ -1,0 +1,12 @@
+# Compile with debug symbols so line numbers show up.
+# -g keeps source lines, -Wall warns on common C bugs.
+gcc -g -Wall main.c -o main
+
+# Valgrind checks an existing binary, 10x to 30x slower.
+# --leak-check=full shows each unfreed block and line.
+# --track-origins=yes traces uninitialized value sources.
+valgrind --leak-check=full --track-origins=yes ./main
+
+# ASan compiles checks into the binary, about 2x slower.
+# -fsanitize=address catches bad reads and leaks on exit.
+gcc -g -fsanitize=address main.c -o main && ./main

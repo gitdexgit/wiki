@@ -1,0 +1,12 @@
+# Print terminal calendars with Monday start and ISO weeks.
+# -w adds week numbers, -m starts weeks on Monday.
+cal -wm
+
+# -n 4 prints 4 months ahead, -S spans months around today.
+cal -wm -n 4 -S
+
+# -3 prints previous, current, and next month together.
+cal -wm3
+
+# Pass a four-digit year to print all 12 months.
+cal -wm 2026

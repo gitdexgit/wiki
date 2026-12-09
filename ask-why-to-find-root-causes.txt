@@ -1,0 +1,22 @@
+RULE: Keep asking why until you find the root cause.
+
+1. Trace each problem back past the first answer.
+   Skip the surface excuse and keep asking why until
+   you hit where the issue began.
+
+2. Never stay quiet out of shyness or fear.
+   People stop asking why to avoid seeming annoying,
+   which keeps broken things unfixed.
+
+3. Asking why shows who knows what they are doing.
+   Real answers take understanding, so digging deeper
+   quickly exposes people who are only guessing.
+
+4. Check that you understand the moving parts.
+   Asking why works best when you know enough about
+   the system to spot a false answer.
+
+Example: waking up tired every day.
+1. Why? You only slept four hours.
+2. Why? You kept scrolling your phone in bed.
+3. Fix: charge your phone in another room.

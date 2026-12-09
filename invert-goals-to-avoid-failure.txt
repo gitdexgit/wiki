@@ -1,0 +1,18 @@
+RULE: Invert a goal to find what guarantees failure.
+
+1. Ask how to ruin the project on purpose.
+   List the mistakes that wreck the result instead of
+   hunting for one clever trick.
+
+2. Turn those failure causes into a ban list.
+   If reversing power or skipping a heatsink fries a
+   circuit, check both before flipping the switch.
+
+3. Win by cutting obvious errors first.
+   In C or games, stop skipping memory maps and vision
+   checks before trying to pull off clever moves.
+
+Example: you must wake up at 7am tomorrow.
+    1. Ask how to miss 7am, and the answer is 3am scrolling.
+    2. Leave the phone in another room and sleep early.
+    3. Cut dumb habits instead of hunting for alarm hacks.

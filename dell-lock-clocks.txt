@@ -1,0 +1,7 @@
+# Cap CPU at 2.0 GHz so it stops stealing thermal headroom.
+# -u sets the upper frequency limit across all cores.
+sudo cpupower frequency-set -u 2000MHz
+
+# Lock Intel GPU at 650 MHz so boost spikes do not overheat.
+# tee writes 650 as root to both max and boost sysfs files.
+echo 650 | sudo tee /sys/class/drm/card0/gt_{max,boost}_freq_mhz

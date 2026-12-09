@@ -1,0 +1,8 @@
+# Print every file here with its filename above the text.
+# -n +1 starts at line 1 so tail prints the full file.
+# Passing multiple files makes tail add ==> name <== headers.
+tail -n +1 *
+
+# Recurse into subfolders while skipping .git and dotfiles.
+# -not -path '*/.*' skips hidden dirs, + batches files.
+find . -not -path '*/.*' -type f -exec tail -n +1 {} +

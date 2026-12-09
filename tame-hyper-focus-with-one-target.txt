@@ -1,0 +1,13 @@
+RULE: Aim hyper-focus at one paper target before typing.
+
+1. Hyper-focus glues you to the first thing you touch.
+   Decide your single task on paper before touching the
+   keyboard or opening a shell.
+
+2. Use external hard stops instead of willpower.
+   Prayer, the gym, or an alarm breaks trance states
+   that willpower cannot stop.
+
+3. Starve ricing and tool tweaking during work hours.
+   Polishing configs feels productive while stealing
+   hours from real coding and study.

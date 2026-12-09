@@ -1,0 +1,15 @@
+RULE: Solve problems using the least CPU, RAM, and time.
+
+1. Working code is only the baseline.
+   Anyone can hack a solution together, while real
+   engineering cuts wasted steps.
+
+2. Linear search checks items one by one.
+   Scanning every item works, yet 1,000 items can
+   take up to 1,000 checks.
+
+3. Binary search halves the work on each step.
+   Splitting sorted data cuts 1,000 items down to at
+   most 10 checks.
+
+https://youtu.be/UuIEbpQms8o?t=3514

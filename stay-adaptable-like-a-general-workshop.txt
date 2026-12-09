@@ -1,0 +1,13 @@
+RULE: Stay adaptable like a workshop, not a stamping machine.
+
+1. Specialized machines break when the job changes.
+   An ASIC builds one thing fast and turns useless
+   the moment requirements shift.
+
+2. General workshops read new blueprints and adapt.
+   A CPU moves slower per task, yet solves any new
+   problem with basic tools.
+
+3. Fixed checklist work gets automated away.
+   If you can fix broken systems with bare tools, you
+   stay valuable on any job.

@@ -1,3 +1,4 @@
-Use this command args for when learning C for the first time:
-
+# Compile a C99 file with warnings and debug symbols enabled.
+# -Wextra -Wall warn on common bugs, -g adds debug lines.
+# -std=c99 enforces C99, -o main sets the output binary name.
 gcc -Wextra -Wall -g -std=c99 -o main main.c

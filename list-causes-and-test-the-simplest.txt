@@ -1,0 +1,18 @@
+RULE: List possible causes first, then test the simplest one.
+
+1. List several causes before chasing one hunch.
+   When something breaks, write three or four causes
+   so your first guess cannot blind you to the real one.
+
+2. Cut explanations that need extra unproven guesses.
+   Use Occam's Razor to pick the cause that fits the
+   facts with the fewest hidden assumptions.
+
+3. Test the simplest likely cause first, not last.
+   If the easy check fails, move down your list
+   instead of forcing your favorite theory to work.
+
+Example: you walk outside and the grass is wet.
+1. List causes like rain, sprinklers, or a car wash.
+2. Check if the street is dry to rule out rain.
+3. Check the sprinkler timer before hunting pipe leaks.

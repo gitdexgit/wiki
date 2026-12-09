@@ -1,0 +1,7 @@
+# Disable the 10-minute X11 screen blanking and sleep timer.
+# s off disables screensaver; -dpms turns off power standby.
+xset s off -dpms
+
+# Persist in ~/.config/i3/config so susl handles sleep alone.
+# --no-startup-id stops i3 from showing a busy wait cursor.
+exec --no-startup-id xset s off -dpms

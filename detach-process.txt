@@ -1,5 +1,7 @@
-Linux:
+# Detach a command on Linux so closing the terminal keeps it.
+# setsid starts a new session; -f forks into the background.
 setsid -f COMMAND
 
-Everywhere else:
+# Portable POSIX fallback for macOS, BSD, or older shells.
+# nohup ignores SIGHUP, >/dev/null 2>&1 mutes output, & runs bg.
 nohup COMMAND >/dev/null 2>&1 &

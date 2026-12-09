@@ -1,2 +1,5 @@
-# Update Arch mirrorlist with the fastest nearby HTTPS mirrors:
+# Rank fast nearby HTTPS Arch mirrors and save mirrorlist.
+# --latest 20 picks 20 newest, --age 12 caps sync at 12 hours.
+# --protocol https filters HTTPS, --sort rate tests speed.
+# --number 10 saves top 10, --download-timeout 15 stops hangs.
 sudo reflector --verbose --latest 20 --number 10 --country Morocco,Spain,Portugal,France,Germany --age 12 --protocol https --sort rate --save /etc/pacman.d/mirrorlist --download-timeout 15

@@ -1,8 +1,10 @@
-# Set pitch black background with built-in X11 tool:
+# Paint the X11 root window solid black without image files.
+# -solid takes a hex color; #000000 is pure black.
 xsetroot -solid "#000000"
 
-# If a compositor blocks xsetroot:
+# Use hsetroot if picom or another compositor hides root.
 hsetroot -solid "#000000"
 
-# Autostart in ~/.config/i3/config:
+# Reapply in ~/.config/i3/config on every reload.
+# exec_always runs on reload, --no-startup-id skips wait icon.
 exec_always --no-startup-id xsetroot -solid "#000000"

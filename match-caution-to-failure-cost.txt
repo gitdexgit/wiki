@@ -1,13 +1,13 @@
-Cost of mistakes
+RULE: Match your caution to the cost of being wrong.
 
-The size of the downside matters more than the odds of winning.
-A 1% chance of losing $10 is harmless. A 1% chance of losing
-your business can wipe you out.
+1. Check downside size before judging the odds.
+   A 1% risk of losing $10 is harmless, while a 1%
+   chance of losing your income can ruin you.
 
-* Low cost of failure. Move fast and fix bugs later.
-  Reversible choices reward speed.
-* High cost of failure. Slow down and check the work line
-  by line. Irreversible choices punish shortcuts.
+2. Move fast when mistakes are cheap and reversible.
+   Test early and fix small bugs later instead of
+   polishing low-stakes work.
 
-Never treat a cheap test like a rocket launch, and never
-treat a fatal risk like a cheap test.
+3. Slow down when failure is expensive or permanent.
+   Check critical steps line by line and never treat
+   a risky change like a toy test.

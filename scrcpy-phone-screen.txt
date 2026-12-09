@@ -1,0 +1,7 @@
+# Mirror Android screen over USB with low lag and stay awake.
+# -m1200 caps max side at 1200px to reduce CPU and lag.
+# -b5M sets video bitrate to 5 Mbps instead of 8 Mbps.
+# --max-fps=30 caps framerate at 30 to keep heat down.
+# --no-audio skips forwarding phone audio to your PC.
+# --stay-awake keeps the phone awake while plugged in.
+scrcpy -m1200 -b5M --max-fps=30 --no-audio --stay-awake

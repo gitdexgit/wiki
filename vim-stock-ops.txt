@@ -1,0 +1,8 @@
+# Stock Vim job control: Vim edits text, shell manages files.
+# Ctrl+Z drops to bash for mv/rm/git; fg returns; :e reloads.
+
+# Copy to OS clipboard: select with V, ggVG, or vip then type:
+"+y
+
+# Paste from OS clipboard in normal mode, Ctrl+Shift+V insert:
+"+p

@@ -13,12 +13,12 @@ THE RULES
      Never overwrite core verbs (y, d, p, :w, POSIX pipes). 
 
   2. The Maintenance Audit:
-     If a tweak saves 2 seconds but costs 2 hours to debug—kill it.
+     If a tweak saves 2 seconds but costs 2 hours to debug, kill it.
      Keep high-ROI tools; discard brittle micro-hacks without regret.
 
   3. Research & Development:
      Explore new paradigms (vis, structural regex, custom shell scripts).
-     Test freely in ~/.local/bin—this is the sandbox.
+     Test freely in ~/.local/bin, this is the sandbox.
 
   4. Distill for imagine:
      Every useful script must be translated into a raw, plain-text
@@ -36,4 +36,4 @@ THE CYCLE
   4. Log out. Back to imagine.
 
 ------------------------------------------------------------------------
-Rule: Play with toys to learn the machine—never to hide from the work.
+Rule: Play with toys to learn the machine, never to hide from the work.

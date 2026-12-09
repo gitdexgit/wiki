@@ -1,5 +1,7 @@
-Make Caps Lock a Control key:
+# Turn Caps Lock into an extra Control key in X11.
+# -option sets XKB rules; ctrl:nocaps maps Caps to Ctrl.
 setxkbmap -option ctrl:nocaps
 
-Reset:
+# Clear all active XKB options back to keyboard defaults.
+# Passing "" resets -option cleanly without a reboot.
 setxkbmap -option ""

@@ -1,0 +1,11 @@
+RULE: The letter i marks powers of two in storage units.
+
+1. Operating systems and RAM count in powers of 1024.
+   KiB, MiB, and GiB step by 1024 per unit.
+
+2. Drive boxes and disks advertise in powers of 1000.
+   KB, MB, and GB step by 1000, so drives look bigger
+   on the box than inside your OS.
+
+3. Check unit tables offline with man.
+   Run man units on any Linux machine for exact ratios.

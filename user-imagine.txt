@@ -1,5 +1,5 @@
 USER: IMAGINE
-"Zero config. It just works—any machine, anywhere on Earth."
+"Zero config. It just works, any machine, anywhere on Earth."
 
 ------------------------------------------------------------------------
 THE IDENTITY

@@ -1,0 +1,9 @@
+RULE: Fix mistakes properly once instead of rushing past.
+
+1. Reject fake speed from skimming and copying.
+   Grabbing quick patches feels fast today and leaves
+   you stuck on the exact same error tomorrow.
+
+2. Slow down to understand why a fix works.
+   Burn the command into your hands once so you never
+   spend time debugging that mistake again.

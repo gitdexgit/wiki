@@ -1,0 +1,18 @@
+RULE: Never let a tool skip work you need to do.
+
+1. Check if doing the task is the real goal.
+   If the job trains you, letting a tool do it
+   wrecks the whole point.
+
+2. Speed up your own work instead of skipping it.
+   Pick faster methods that still force you to do
+   the hard part yourself.
+
+3. Automate boring chores, never the main skill.
+   No tool can learn for you, so save shortcuts for
+   tasks that teach you nothing.
+
+Example: letting AI do your homework.
+1. You save an hour, then fail the test alone.
+2. Study one solved example, then do the rest.
+3. Let tools check spelling only after you finish.

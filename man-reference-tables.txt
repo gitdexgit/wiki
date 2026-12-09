@@ -1,0 +1,17 @@
+# Section 7 holds offline reference tables and conventions.
+
+# Octal, decimal, and hex ASCII character table.
+man 7 ascii
+
+# ISO 8859-1 character table and codes.
+man 7 latin1
+
+# C operator precedence and evaluation order table.
+man 7 operator
+
+# Standard POSIX signal numbers and default actions.
+man 7 signal
+
+# List every page in section 7.
+# -s 7 filters to section 7, -k . matches any entry.
+man -s 7 -k .

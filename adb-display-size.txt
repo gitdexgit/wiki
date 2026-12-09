@@ -1,0 +1,9 @@
+# Check current physical and override screen resolution.
+adb shell wm size
+
+# Set Android virtual screen size as WIDTHxHEIGHT.
+# First number sets width, second number sets height.
+adb shell wm size 500x1040
+
+# Restore default hardware size if layout looks broken.
+adb shell wm size reset
